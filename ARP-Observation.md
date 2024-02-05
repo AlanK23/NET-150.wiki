@@ -1,0 +1,1 @@
+'arp -d" is the command used to clear your arp cache. This exercise was a training in how to search through ARP packages being sent through a router, being used to ask the router who is coming through and confirm the packages are what they say they are through their MAC address.
