@@ -1,0 +1,1 @@
+ARP is used to identify a computer. One computer will ask who another computer is by using it's MAC address, almost like a phone book, with the MAC address being their unique address. Tracing packets is simple, simply using Wireshark and clicking the fin, then using command prompt to ping a device is a great way to use a packet tracer.
