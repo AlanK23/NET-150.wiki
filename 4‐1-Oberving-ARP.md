@@ -1,0 +1,1 @@
+During this lab, I learned how to simulate a simple network and use the ARP command in such simulation program. I connected 4 computers to a switch and pinged PC4 with PC0, confirming it to be a successful network setup. "arp -a" will display all ARP entries.
